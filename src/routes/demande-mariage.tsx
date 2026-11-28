@@ -63,7 +63,8 @@ export default function DemandeMariageRoute() {
           <li>
             Nuit Prestige à bord — 380 € pour 2 personnes, sortie en mer d’1 h au coucher de
             soleil incluse, plateau tapas (Una Mas) et petit-déjeuner à bord
-            le lendemain matin jusqu’à 10 h, de 18 h à 12 h
+            le lendemain matin jusqu’à 10 h, de 18 h à 12 h. Du 1er décembre au 10 janvier, pas de
+            tapas (partenaires fermés) : service de raclette possible sur demande
           </li>
         </ul>
 

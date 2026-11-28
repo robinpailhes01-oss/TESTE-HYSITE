@@ -100,7 +100,7 @@ export const PRICES: PriceItem[] = [
     group: 'nuit',
     bookingType: 'nuit_prestige',
     label: 'Nuit Prestige — avec sortie en mer',
-    detail: 'Sortie en mer au coucher de soleil, tapas (Una Mas) et petit-déjeuner à bord inclus, servi jusqu’à 10 h — 18 h à 12 h le lendemain. Disponible à partir du 1er avril 2027.',
+    detail: 'Sortie en mer au coucher de soleil, tapas (Una Mas) et petit-déjeuner à bord inclus, servi jusqu’à 10 h — 18 h à 12 h le lendemain. Du 1er décembre au 10 janvier : pas de tapas (partenaires fermés), raclette possible sur demande. Disponible à partir du 1er avril 2027.',
     amount: 380,
     availableFrom: '2027-04-01',
     paymentMode: 'full',
