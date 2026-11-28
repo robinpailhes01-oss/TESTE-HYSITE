@@ -16,7 +16,7 @@ const OFFERS = [
     group: 'nuit',
     amount: '200 €',
     unit: 'la nuit',
-    desc: 'À partir de 200 € (petit-déjeuner à bord, jusqu’à 10 h), ou 380 € en Nuit Prestige avec sortie en mer au coucher de soleil et tapas Una Mas. Le yacht pour vous seuls. Jusqu’à 2 personnes.',
+    desc: 'À partir de 200 € (petit-déjeuner à bord, jusqu’à 10 h), ou 380 € en Nuit Prestige avec sortie en mer au coucher de soleil et tapas Una Mas (du 1er décembre au 10 janvier : pas de tapas, raclette sur demande). Le yacht pour vous seuls. Jusqu’à 2 personnes.',
   },
 ]
 

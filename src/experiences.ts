@@ -7,7 +7,7 @@ export type Step = { time: string; label: string; it?: string; note: string }
    directement de l'embarquement à la nuit à bord. */
 export const NIGHT_STEPS: Step[] = [
   { time: '18 h 00', label: 'Embarquement', note: 'Accueil au ponton, le yacht et la cabine sont prêts.' },
-  { time: 'Coucher de soleil', label: 'Sortie en mer', it: '& tapas', note: 'Une heure au large, plateau tapas de notre partenaire Una Mas.' },
+  { time: 'Coucher de soleil', label: 'Sortie en mer', it: '& tapas', note: 'Une heure au large, plateau tapas de notre partenaire Una Mas. Du 1er décembre au 10 janvier : pas de tapas (partenaires fermés), raclette possible sur demande.' },
   { time: '23 h 00', label: 'Nuit à bord', note: 'Bercés par le clapot, amarrés au calme du port.' },
   { time: '10 h 00', label: 'Petit-déjeuner', it: 'à bord', note: 'Petit-déjeuner servi à bord jusqu’à 10 h. Checkout à midi.' },
 ]
@@ -145,7 +145,7 @@ export const EXPERIENCES: Experience[] = [
     includes: [
       { label: 'Le yacht pour vous seuls', detail: '18 h → 12 h le lendemain' },
       { label: 'Jusqu’à 2 personnes', detail: 'Formule intimiste' },
-      { label: 'Nuit Prestige : sortie en mer au coucher de soleil', detail: 'Avec tapas de notre partenaire Una Mas — disponible à partir du 1er avril 2027' },
+      { label: 'Nuit Prestige : sortie en mer au coucher de soleil', detail: 'Avec tapas de notre partenaire Una Mas (du 1er décembre au 10 janvier : pas de tapas, raclette sur demande) — disponible à partir du 1er avril 2027' },
       { label: 'Nuit à quai : amarré au calme', detail: 'Sans sortie en mer' },
       { label: 'Petit-déjeuner inclus', detail: 'Servi à bord, jusqu’à 10 h' },
     ],
@@ -176,7 +176,7 @@ export const EXPERIENCES: Experience[] = [
         duration: '18 h — jusqu’à 12 h le lendemain',
         amount: '380 €',
         season: 'Disponible à partir du 1er avril 2027',
-        desc: 'La formule signature : sortie en mer au coucher de soleil, plateau tapas (Una Mas), nuit à bord, petit-déjeuner à bord inclus le lendemain matin, jusqu’à 10 h.',
+        desc: 'La formule signature : sortie en mer au coucher de soleil, plateau tapas (Una Mas), nuit à bord, petit-déjeuner à bord inclus le lendemain matin, jusqu’à 10 h. Du 1er décembre au 10 janvier, nos partenaires étant fermés, pas de tapas : un service de raclette peut être mis en place sur demande.',
         highlight: 'La plus demandée',
       },
     ],

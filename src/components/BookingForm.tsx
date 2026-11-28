@@ -332,6 +332,12 @@ export default function BookingForm({ group: fixedGroup }: Props) {
           {nightFormule === 'prestige' ? (
             <p className="field__note">Disponible à partir du 1er avril 2027.</p>
           ) : null}
+          {nightFormule === 'prestige' ? (
+            <p className="field__note">
+              Du 1er décembre au 10 janvier, pas de tapas (partenaires fermés) : raclette possible
+              sur demande à <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+            </p>
+          ) : null}
         </div>
       )}
 
