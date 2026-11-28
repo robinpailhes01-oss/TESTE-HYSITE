@@ -330,7 +330,7 @@ export default function BookingForm({ group: fixedGroup }: Props) {
             <option value="sans-sortie">Nuit à quai — petit-déjeuner seul (200 €)</option>
           </select>
           {nightFormule === 'prestige' ? (
-            <p className="field__note">Disponible à partir du 1er avril 2027.</p>
+            <p className="field__note">Disponible à partir du 10 avril 2027.</p>
           ) : null}
           {nightFormule === 'prestige' ? (
             <p className="field__note">
