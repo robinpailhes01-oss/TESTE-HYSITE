@@ -117,10 +117,9 @@ section {
 }
 
 .kicker {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
 }
 
@@ -238,7 +237,7 @@ section {
 }
 
 .monogram img {
-  height: 34px;
+  height: 48px;
   width: auto;
   display: block;
 }
@@ -324,12 +323,10 @@ section {
 }
 
 .hero__kicker {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--white-muted);
-  text-shadow: 0 1px 14px rgba(12, 43, 69, 0.55);
 }
 
 .hero__title {
@@ -388,7 +385,6 @@ section {
   font-weight: 500;
   color: var(--white-muted);
   white-space: nowrap;
-  text-shadow: 0 1px 16px rgba(12, 43, 69, 0.6);
 }
 
 .hero__meta svg {
@@ -467,17 +463,15 @@ section {
 }
 
 .manifesto__cell dt {
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
   margin-bottom: 4px;
 }
 
 .manifesto__cell dd {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: 24px;
 }
 
@@ -534,10 +528,9 @@ section {
   width: fit-content;
   align-items: center;
   gap: 8px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
 }
 
@@ -575,9 +568,8 @@ section {
 
 .exp__list li span:last-child {
   color: var(--ink-muted);
-  font-size: 12.5px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.01em;
   white-space: nowrap;
 }
 
@@ -661,9 +653,9 @@ section {
 }
 
 .route__time {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.02em;
   color: var(--white-muted);
 }
 
@@ -682,7 +674,7 @@ section {
 }
 
 .route__note {
-  font-size: 13.5px;
+  font-size: 14px;
   color: var(--white-muted);
   margin-top: 6px;
   max-width: 26ch;
@@ -746,16 +738,14 @@ section {
 }
 
 .specs__key {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
 }
 
 .specs__value {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: 23px;
 }
 
@@ -794,11 +784,9 @@ section {
 
 .band__quote p {
   font-family: var(--font-serif);
-  font-style: italic;
   font-size: clamp(22px, 2.8vw, 34px);
   line-height: 1.45;
   max-width: 26em;
-  text-shadow: 0 1px 20px rgba(12, 43, 69, 0.5);
 }
 
 
@@ -838,17 +826,15 @@ section {
 }
 
 .offer__amount {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: clamp(38px, 3.4vw, 48px);
   color: var(--ocean);
 }
 
 .offer__unit {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
 }
 
@@ -923,10 +909,9 @@ section {
 }
 
 .field label {
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--white-muted);
 }
 
@@ -1085,8 +1070,7 @@ section {
 }
 
 .review__text {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: clamp(17px, 1.6vw, 21px);
   line-height: 1.5;
 }
@@ -1655,8 +1639,7 @@ section {
 }
 
 .page-price__value {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: clamp(38px, 3.6vw, 52px);
 }
 
@@ -1781,10 +1764,9 @@ section {
 }
 
 .hour-panel__label {
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
   margin-bottom: 10px;
 }
@@ -1940,17 +1922,15 @@ section {
 }
 
 .formule__num {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: 15px;
   color: var(--ink-muted);
 }
 
 .formule__badge {
-  font-size: 10.5px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ocean);
   border: 1px solid currentColor;
   border-radius: 100px;
@@ -1962,17 +1942,15 @@ section {
 }
 
 .formule__duration {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-muted);
 }
 
 .formule__season {
-  font-size: 12.5px;
-  font-style: italic;
-  font-family: var(--font-serif);
+  font-size: 13px;
+  font-family: var(--font-sans);
   color: var(--ocean);
 }
 
@@ -1984,8 +1962,7 @@ section {
 }
 
 .formule__amount {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: 36px;
   color: var(--ocean);
 }
